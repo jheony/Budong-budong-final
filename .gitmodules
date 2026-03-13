@@ -1,0 +1,15 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/6udong-6udong/budong-budong.git
+[submodule "batch"]
+	path = batch
+	url = https://github.com/6udong-6udong/budong-batch.git
+[submodule "monitoring"]
+	path = monitoring
+	url = https://github.com/6udong-6udong/monitoring.git
+[submodule "chat"]
+	path = chat
+	url = https://github.com/6udong-6udong/chat-server.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/6udong-6udong/frontend.git
